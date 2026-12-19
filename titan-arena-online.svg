@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1428"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0c1428" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <g opacity="0.12" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+    <line x1="0" y1="540" x2="1280" y2="540"/>
+    <line x1="320" y1="0" x2="320" y2="720"/>
+    <line x1="640" y1="0" x2="640" y2="720"/>
+    <line x1="960" y1="0" x2="960" y2="720"/>
+  </g>
+  <g transform="translate(940,300)" opacity="0.82">
+    <circle cx="0" cy="0" r="140" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="14 10"/>
+    <circle cx="0" cy="0" r="95" fill="#4338ca" fill-opacity="0.22" stroke="#f43f5e" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#22d3ee" stroke-width="2"/>
+    <circle cx="0" cy="0" r="7" fill="#f43f5e"/>
+    <line x1="-185" y1="0" x2="-55" y2="0" stroke="#22d3ee" stroke-width="3"/>
+    <line x1="55" y1="0" x2="185" y2="0" stroke="#22d3ee" stroke-width="3"/>
+    <line x1="0" y1="-185" x2="0" y2="-55" stroke="#22d3ee" stroke-width="3"/>
+    <line x1="0" y1="55" x2="0" y2="185" stroke="#22d3ee" stroke-width="3"/>
+  </g>
+  <path d="M0 640 L180 510 L260 510 L290 420 L430 420 L460 540 L690 540 L730 460 L920 460 L960 570 L1280 500 L1280 720 L0 720 Z" fill="#05070e" fill-opacity="0.72"/>
+  <rect x="64" y="64" width="170" height="38" rx="19" fill="#22d3ee" fill-opacity="0.18" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="149" y="89" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1">MOBA</text>
+  <rect x="64" y="255" width="96" height="6" rx="3" fill="#f43f5e"/>
+  <text x="64" y="345" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="800">Titan Arena Online</text>
+  <text x="64" y="405" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600">GAMEPORTAL EDITION</text>
+</svg>

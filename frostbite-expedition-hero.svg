@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081826"/>
+      <stop offset="100%" stop-color="#0f3c5c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#081826" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <g opacity="0.12" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+    <line x1="0" y1="540" x2="1280" y2="540"/>
+    <line x1="320" y1="0" x2="320" y2="720"/>
+    <line x1="640" y1="0" x2="640" y2="720"/>
+    <line x1="960" y1="0" x2="960" y2="720"/>
+  </g>
+  <circle cx="980" cy="210" r="115" fill="#7dd3fc" fill-opacity="0.24"/>
+  <circle cx="980" cy="210" r="78" fill="#e0f2fe" fill-opacity="0.36"/>
+  <g fill="#05060b" fill-opacity="0.85">
+    <path d="M0 720 L0 520 L70 360 L110 500 L165 300 L215 480 L280 390 L350 540 L480 490 L610 560 L750 420 L800 540 L870 290 L915 480 L1020 330 L1075 510 L1160 360 L1225 500 L1280 430 L1280 720 Z"/>
+  </g>
+  <g transform="translate(980,210)" fill="none" stroke="#7dd3fc" stroke-width="2" opacity="0.5">
+    <circle r="150" stroke-dasharray="6 10"/>
+    <circle r="190" stroke-dasharray="3 14"/>
+  </g>
+
+</svg>

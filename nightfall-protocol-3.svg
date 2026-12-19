@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b1654"/>
+      <stop offset="100%" stop-color="#0c1020"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g transform="translate(940,300)" opacity="0.82">
+    <circle cx="0" cy="0" r="140" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="14 10"/>
+    <circle cx="0" cy="0" r="95" fill="#4c1d95" fill-opacity="0.22" stroke="#38bdf8" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#c084fc" stroke-width="2"/>
+    <circle cx="0" cy="0" r="7" fill="#38bdf8"/>
+    <line x1="-185" y1="0" x2="-55" y2="0" stroke="#c084fc" stroke-width="3"/>
+    <line x1="55" y1="0" x2="185" y2="0" stroke="#c084fc" stroke-width="3"/>
+    <line x1="0" y1="-185" x2="0" y2="-55" stroke="#c084fc" stroke-width="3"/>
+    <line x1="0" y1="55" x2="0" y2="185" stroke="#c084fc" stroke-width="3"/>
+  </g>
+  <path d="M0 640 L180 510 L260 510 L290 420 L430 420 L460 540 L690 540 L730 460 L920 460 L960 570 L1280 500 L1280 720 L0 720 Z" fill="#05070e" fill-opacity="0.72"/>
+  <g transform="translate(64,130)">
+    <rect width="190" height="250" rx="14" fill="#060914" fill-opacity="0.72" stroke="#c084fc" stroke-width="2"/>
+    <rect x="215" y="0" width="190" height="250" rx="14" fill="#060914" fill-opacity="0.72" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="430" y="0" width="190" height="250" rx="14" fill="#060914" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="95" cy="95" r="42" fill="#c084fc" fill-opacity="0.25" stroke="#c084fc" stroke-width="2"/>
+    <circle cx="310" cy="95" r="42" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="525" cy="95" r="42" fill="#4c1d95" fill-opacity="0.45" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
+    <rect x="28" y="168" width="134" height="14" rx="7" fill="#c084fc" fill-opacity="0.7"/>
+    <rect x="243" y="168" width="134" height="14" rx="7" fill="#38bdf8" fill-opacity="0.7"/>
+    <rect x="458" y="168" width="134" height="14" rx="7" fill="#94a3b8"/>
+  </g>
+  <text x="44" y="676" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Nightfall Protocol — Trang Bị &amp; Kỹ Năng (Bắn Súng)</text>
+</svg>

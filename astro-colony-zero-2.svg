@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#081226"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g opacity="0.3" stroke="#38bdf8" stroke-width="1.2">
+    <circle cx="960" cy="300" r="190" fill="none"/>
+    <ellipse cx="960" cy="300" rx="260" ry="75" fill="none" transform="rotate(-18 960 300)"/>
+    <ellipse cx="960" cy="300" rx="260" ry="75" fill="none" transform="rotate(22 960 300)"/>
+  </g>
+  <g transform="translate(960,295)">
+    <circle cx="0" cy="0" r="78" fill="#1d4ed8" stroke="#38bdf8" stroke-width="3"/>
+    <path d="M-95 45 L0 -120 L95 45 L25 20 L0 65 L-25 20 Z" fill="#38bdf8" fill-opacity="0.35" stroke="#2dd4bf" stroke-width="2.5"/>
+    <circle cx="0" cy="-20" r="16" fill="#2dd4bf"/>
+  </g>
+  <circle cx="760" cy="130" r="4" fill="#ffffff" opacity="0.7"/>
+  <circle cx="1140" cy="170" r="5" fill="#2dd4bf" opacity="0.8"/>
+  <circle cx="820" cy="490" r="4" fill="#38bdf8" opacity="0.8"/>
+  <rect x="44" y="44" width="240" height="44" rx="22" fill="#060914" fill-opacity="0.75" stroke="#2dd4bf" stroke-width="1.5"/>
+  <text x="164" y="72" text-anchor="middle" fill="#2dd4bf" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">CHẾ ĐỘ CHIẾN DỊCH</text>
+  <g transform="translate(84,150)">
+    <rect width="380" height="240" rx="16" fill="#060914" fill-opacity="0.62" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <path d="M30 180 L110 110 L190 140 L280 70 L345 95" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="110" cy="110" r="8" fill="#2dd4bf"/>
+    <circle cx="280" cy="70" r="8" fill="#38bdf8"/>
+  </g>
+  <text x="44" y="676" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Astro Colony Zero — Bản Đồ &amp; Khám Phá</text>
+</svg>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2e1042"/>
+      <stop offset="100%" stop-color="#090910"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="980" cy="210" r="115" fill="#a855f7" fill-opacity="0.24"/>
+  <circle cx="980" cy="210" r="78" fill="#f43f5e" fill-opacity="0.36"/>
+  <g fill="#05060b" fill-opacity="0.85">
+    <path d="M0 720 L0 520 L70 360 L110 500 L165 300 L215 480 L280 390 L350 540 L480 490 L610 560 L750 420 L800 540 L870 290 L915 480 L1020 330 L1075 510 L1160 360 L1225 500 L1280 430 L1280 720 Z"/>
+  </g>
+  <g transform="translate(980,210)" fill="none" stroke="#a855f7" stroke-width="2" opacity="0.5">
+    <circle r="150" stroke-dasharray="6 10"/>
+    <circle r="190" stroke-dasharray="3 14"/>
+  </g>
+  <rect x="44" y="44" width="240" height="44" rx="22" fill="#060914" fill-opacity="0.75" stroke="#f43f5e" stroke-width="1.5"/>
+  <text x="164" y="72" text-anchor="middle" fill="#f43f5e" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">CHẾ ĐỘ CHIẾN DỊCH</text>
+  <g transform="translate(84,150)">
+    <rect width="380" height="240" rx="16" fill="#060914" fill-opacity="0.62" stroke="#a855f7" stroke-opacity="0.5"/>
+    <path d="M30 180 L110 110 L190 140 L280 70 L345 95" fill="none" stroke="#a855f7" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="110" cy="110" r="8" fill="#f43f5e"/>
+    <circle cx="280" cy="70" r="8" fill="#a855f7"/>
+  </g>
+  <text x="44" y="676" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Phantom Whisper — Bản Đồ &amp; Khám Phá</text>
+</svg>

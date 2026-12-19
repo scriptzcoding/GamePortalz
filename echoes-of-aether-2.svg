@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#130d2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="980" cy="240" r="130" fill="#34d399" fill-opacity="0.2"/>
+  <circle cx="980" cy="240" r="92" fill="#a78bfa" fill-opacity="0.25"/>
+  <g transform="translate(960,300)">
+    <polygon points="0,-165 26,-35 160,0 26,35 0,165 -26,35 -160,0 -26,-35" fill="#34d399" fill-opacity="0.22" stroke="#34d399" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="70" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="8 8"/>
+    <path d="M0 -85 L18 0 L0 85 L-18 0 Z" fill="#a78bfa" fill-opacity="0.75"/>
+  </g>
+  <path d="M0 630 L210 500 L390 580 L590 440 L780 560 L1010 410 L1280 570 L1280 720 L0 720 Z" fill="#070812" fill-opacity="0.75"/>
+  <rect x="44" y="44" width="240" height="44" rx="22" fill="#060914" fill-opacity="0.75" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="164" y="72" text-anchor="middle" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">CHẾ ĐỘ CHIẾN DỊCH</text>
+  <g transform="translate(84,150)">
+    <rect width="380" height="240" rx="16" fill="#060914" fill-opacity="0.62" stroke="#34d399" stroke-opacity="0.5"/>
+    <path d="M30 180 L110 110 L190 140 L280 70 L345 95" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="110" cy="110" r="8" fill="#a78bfa"/>
+    <circle cx="280" cy="70" r="8" fill="#34d399"/>
+  </g>
+  <text x="44" y="676" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Echoes of Aether — Bản Đồ &amp; Khám Phá</text>
+</svg>

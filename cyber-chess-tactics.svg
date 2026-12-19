@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1222"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="76%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0a1222" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <g opacity="0.12" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/>
+    <line x1="0" y1="540" x2="1280" y2="540"/>
+    <line x1="320" y1="0" x2="320" y2="720"/>
+    <line x1="640" y1="0" x2="640" y2="720"/>
+    <line x1="960" y1="0" x2="960" y2="720"/>
+  </g>
+  <g opacity="0.22" stroke="#818cf8" stroke-width="1.5" fill="none">
+    <path d="M720 120 L1220 120 M720 200 L1220 200 M720 280 L1220 280 M720 360 L1220 360 M720 440 L1220 440"/>
+    <path d="M780 80 L780 520 M880 80 L880 520 M980 80 L980 520 M1080 80 L1080 520 M1180 80 L1180 520"/>
+  </g>
+  <g transform="translate(880,290)">
+    <polygon points="0,-130 112,-65 112,65 0,130 -112,65 -112,-65" fill="#3730a3" fill-opacity="0.35" stroke="#818cf8" stroke-width="3"/>
+    <polygon points="0,-82 71,-41 71,41 0,82 -71,41 -71,-41" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="10 6"/>
+    <circle cx="0" cy="0" r="36" fill="#818cf8" fill-opacity="0.28" stroke="#818cf8" stroke-width="2.5"/>
+    <path d="M-18 12 L0 -20 L18 12 L8 12 L8 26 L-8 26 L-8 12 Z" fill="#818cf8"/>
+  </g>
+  <path d="M0 620 L260 540 L480 580 L740 490 L1020 555 L1280 470 L1280 720 L0 720 Z" fill="#060812" fill-opacity="0.68"/>
+  <rect x="64" y="64" width="170" height="38" rx="19" fill="#818cf8" fill-opacity="0.18" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="149" y="89" text-anchor="middle" fill="#818cf8" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1">Chiến Thuật</text>
+  <rect x="64" y="255" width="96" height="6" rx="3" fill="#22d3ee"/>
+  <text x="64" y="345" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="800">Cyber Chess Tactics</text>
+  <text x="64" y="405" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600">GAMEPORTAL EDITION</text>
+</svg>
