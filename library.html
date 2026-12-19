@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>GamePortal - Thư Viện &amp; Hồ Sơ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar"></nav>
+
+    <main class="page-container">
+        <section class="profile-banner" id="profile-banner"></section>
+
+        <div class="tab-bar" id="lib-tabs">
+            <button type="button" class="chip active" data-ltab="library">📚 Thư Viện Game</button>
+            <button type="button" class="chip" data-ltab="wishlist">♥ Danh Sách Yêu Thích</button>
+            <button type="button" class="chip" data-ltab="orders">🧾 Lịch Sử Đơn Hàng</button>
+            <button type="button" class="chip" data-ltab="profile">👤 Hồ Sơ &amp; Thành Tựu</button>
+        </div>
+
+        <section id="lib-content"></section>
+    </main>
+
+    <footer class="footer"></footer>
+    <script src="js/games-data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/library.js"></script>
+</body>
+</html>

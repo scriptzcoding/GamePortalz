@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>GamePortal - Hỗ Trợ &amp; FAQ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar"></nav>
+
+    <main class="page-container">
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">Trung Tâm Hỗ Trợ &amp; Hỏi Đáp</h1>
+                <p class="page-subtitle">Tìm câu trả lời nhanh, kiểm tra độ tương thích PC của bạn hoặc gửi yêu cầu hỗ trợ.</p>
+            </div>
+        </div>
+
+        <div class="support-grid">
+            <section>
+                <div class="toolbar" style="margin-bottom:16px;">
+                    <input type="search" id="faq-search" placeholder="Tìm câu hỏi thường gặp (VD: giảm giá, thư viện, demo)..." style="width:100%;">
+                </div>
+                <div class="faq-list" id="faq-list"></div>
+            </section>
+
+            <section>
+                <div class="support-card">
+                    <h3 style="margin-bottom:12px;">💻 Kiểm Tra Cấu Hình PC Nhanh</h3>
+                    <div class="input-group" style="margin-bottom:12px;">
+                        <label for="spec-ram">Dung lượng RAM máy tính</label>
+                        <select id="spec-ram">
+                            <option value="4">4 GB RAM</option>
+                            <option value="8">8 GB RAM</option>
+                            <option value="16" selected>16 GB RAM</option>
+                            <option value="32">32 GB RAM trở lên</option>
+                        </select>
+                    </div>
+                    <div class="input-group" style="margin-bottom:14px;">
+                        <label for="spec-gpu">Nhóm Card Đồ Họa (GPU)</label>
+                        <select id="spec-gpu">
+                            <option value="1">Card Onboard / Phổ thông (UHD / GT 1030)</option>
+                            <option value="2" selected>Tầm trung (GTX 1650 / GTX 1660 / RTX 2060)</option>
+                            <option value="3">Hiệu năng cao (RTX 3060 / 3070 trở lên)</option>
+                        </select>
+                    </div>
+                    <button type="button" class="btn" id="spec-check-btn" style="width:100%;margin-bottom:12px;">Kiểm Tra Tương Thích</button>
+                    <div id="spec-check-result"></div>
+                </div>
+
+                <div class="support-card">
+                    <h3 style="margin-bottom:12px;">📩 Gửi Yêu Cầu Hỗ Trợ (Demo)</h3>
+                    <form id="support-ticket-form" style="display:flex;flex-direction:column;gap:12px;">
+                        <div class="input-group">
+                            <label for="sup-email">Email liên hệ</label>
+                            <input type="email" id="sup-email" placeholder="ban@example.com" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="sup-subject">Chủ đề</label>
+                            <input type="text" id="sup-subject" placeholder="VD: Hỏi về mã giảm giá hoặc tải game" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="sup-msg">Nội dung chi tiết</label>
+                            <textarea id="sup-msg" rows="3" placeholder="Mô tả vấn đề bạn đang gặp..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Gửi Yêu Cầu</button>
+                    </form>
+                </div>
+
+                <div class="support-card">
+                    <h3 style="margin-bottom:12px;">📋 Yêu Cầu Đã Gửi</h3>
+                    <div id="support-ticket-list" class="review-list"></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer"></footer>
+    <script src="js/games-data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/support.js"></script>
+</body>
+</html>

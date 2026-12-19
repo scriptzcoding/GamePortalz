@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>GamePortal - Cửa Hàng 24 Tựa Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar"></nav>
+
+    <main class="page-container">
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">Cửa Hàng GamePortal</h1>
+                <p class="page-subtitle">Khám phá toàn bộ 24 tựa game với bộ lọc thông minh, sắp xếp và xem nhanh theo lưới hoặc danh sách.</p>
+            </div>
+            <a href="deals.html" class="btn-outline">🔥 Xem Kho Mã Giảm Giá</a>
+        </div>
+
+        <section class="toolbar" aria-label="Bộ lọc game">
+            <div class="toolbar-row">
+                <input type="search" id="game-search" placeholder="Tìm game theo tên, thể loại, studio (hỗ trợ gõ không dấu)..." aria-label="Tìm game">
+                <select id="game-price" aria-label="Lọc mức giá">
+                    <option value="all">Mức giá: Tất cả</option>
+                    <option value="free">Miễn Phí</option>
+                    <option value="sale">Đang Giảm Giá</option>
+                    <option value="under250">Dưới 250.000₫</option>
+                    <option value="250to400">250.000₫ – 400.000₫</option>
+                    <option value="over400">Trên 400.000₫</option>
+                </select>
+                <select id="game-platform" aria-label="Lọc nền tảng">
+                    <option value="all">Nền tảng: Tất cả</option>
+                    <option value="PC">PC</option>
+                    <option value="PS5">PS5</option>
+                    <option value="Xbox">Xbox</option>
+                    <option value="Switch">Switch</option>
+                </select>
+                <select id="game-sort" aria-label="Sắp xếp">
+                    <option value="default">Sắp xếp: Mặc định</option>
+                    <option value="rating">Đánh giá cao nhất</option>
+                    <option value="discount">Giảm giá sâu nhất</option>
+                    <option value="price-asc">Giá: Thấp đến cao</option>
+                    <option value="price-desc">Giá: Cao đến thấp</option>
+                    <option value="name">Tên: A đến Z</option>
+                </select>
+            </div>
+
+            <div class="chips" id="game-chips"></div>
+
+            <div class="toolbar-meta">
+                <p class="result-count" id="result-count" role="status"></p>
+                <div class="view-controls">
+                    <button type="button" class="btn-outline" id="reset-filters-btn">Đặt lại lọc</button>
+                    <button type="button" class="btn-icon-sq active" id="view-grid-btn" title="Xem dạng lưới">⊞</button>
+                    <button type="button" class="btn-icon-sq" id="view-list-btn" title="Xem dạng danh sách">☰</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid-container" id="store-grid"></div>
+        <p class="no-result" id="no-result" hidden>Không tìm thấy game phù hợp. Hãy thử bỏ bớt bộ lọc hoặc tìm từ khóa khác.</p>
+        <div class="pagination" id="store-pagination"></div>
+    </main>
+
+    <footer class="footer"></footer>
+    <script src="js/games-data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/featured.js"></script>
+</body>
+</html>

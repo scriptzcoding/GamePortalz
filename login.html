@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>GamePortal - Đăng Nhập &amp; Đăng Ký</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar"></nav>
+
+    <main class="auth-container">
+        <div class="auth-box">
+            <input type="radio" name="tab" id="tab-login" checked>
+            <input type="radio" name="tab" id="tab-signup">
+
+            <div class="auth-tabs">
+                <label for="tab-login">Đăng Nhập</label>
+                <label for="tab-signup">Đăng Ký</label>
+            </div>
+
+            <form id="login-form" class="auth-form">
+                <h2>Chào Mừng Trở Lại</h2>
+                <p style="font-size:13px;color:var(--text-muted);margin-bottom:4px;">Đăng nhập để quản lý Thư Viện, Đơn Hàng và gửi Đánh Giá game.</p>
+                <div class="input-group">
+                    <label for="login-email">Email hoặc Tên đăng nhập</label>
+                    <input type="text" id="login-email" placeholder="Nhập email hoặc tên đăng nhập" required>
+                </div>
+                <div class="input-group">
+                    <label for="login-password">Mật khẩu</label>
+                    <div class="input-wrap">
+                        <input type="password" id="login-password" placeholder="Nhập mật khẩu" required>
+                        <button type="button" class="toggle-pass" data-target="login-password">Hiện</button>
+                    </div>
+                </div>
+                <button type="submit" class="btn auth-btn">Đăng Nhập</button>
+                <div class="demo-divider">hoặc trải nghiệm tức thì</div>
+                <button type="button" class="btn-outline" id="demo-login-btn" style="width:100%;">⚡ Đăng Nhập Nhanh (Tài Khoản Demo)</button>
+            </form>
+
+            <form id="signup-form" class="auth-form">
+                <h2>Tạo Tài Khoản Mới</h2>
+                <p style="font-size:13px;color:var(--text-muted);margin-bottom:4px;">Dữ liệu demo được lưu cục bộ trên trình duyệt của bạn.</p>
+                <div class="input-group">
+                    <label for="signup-username">Tên đăng nhập</label>
+                    <input type="text" id="signup-username" placeholder="3–20 ký tự (chữ, số, _ hoặc .)" required>
+                </div>
+                <div class="input-group">
+                    <label for="signup-email">Địa Chỉ Email</label>
+                    <input type="email" id="signup-email" placeholder="ban@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="signup-password">Mật khẩu (tối thiểu 6 ký tự)</label>
+                    <div class="input-wrap">
+                        <input type="password" id="signup-password" placeholder="Tạo mật khẩu mạnh" required>
+                        <button type="button" class="toggle-pass" data-target="signup-password">Hiện</button>
+                    </div>
+                    <div class="pass-meter"><div class="pass-meter-fill" id="pass-meter-fill"></div></div>
+                </div>
+                <button type="submit" class="btn auth-btn">Đăng Ký Tài Khoản</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer"></footer>
+    <script src="js/games-data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

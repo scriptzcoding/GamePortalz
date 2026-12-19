@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>GamePortal - Ưu Đãi & Mã Giảm Giá</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar"></nav>
+
+    <main class="page-container">
+        <section class="deals-hero">
+            <div>
+                <span class="tag" style="margin-bottom:10px;">⚡ Flash Sale Cuối Ngày</span>
+                <h1 style="font-size:clamp(26px,3.2vw,38px);margin-bottom:8px;">Siêu Hội Săn Deal GamePortal</h1>
+                <p style="color:var(--text-soft);max-width:580px;">Hàng loạt tựa game giảm giá trực tiếp đến 30% và áp dụng thêm mã khuyến mãi chồng đơn trong giỏ hàng.</p>
+            </div>
+            <div class="countdown-row" aria-label="Thời gian còn lại của Flash Sale">
+                <div class="count-box"><strong id="cd-hours">00</strong><span>Giờ</span></div>
+                <div class="count-box"><strong id="cd-mins">00</strong><span>Phút</span></div>
+                <div class="count-box"><strong id="cd-secs">00</strong><span>Giây</span></div>
+            </div>
+        </section>
+
+        <div class="section-head" style="margin-top:16px;">
+            <h2 class="page-title">Kho Mã Giảm Giá (Bấm Áp Dụng Ngay)</h2>
+        </div>
+        <div class="coupon-vault" id="coupon-vault"></div>
+
+        <div class="section-head">
+            <h2 class="page-title">Game Đang Giảm Giá</h2>
+            <a href="featured.html?price=sale" class="section-link">Lọc trong Cửa Hàng &rarr;</a>
+        </div>
+        <div class="grid-container cards-compact" id="deals-sale-grid"></div>
+
+        <div class="section-head">
+            <h2 class="page-title">Game Miễn Phí 100%</h2>
+            <a href="featured.html?price=free" class="section-link">Xem tất cả game miễn phí &rarr;</a>
+        </div>
+        <div class="grid-container cards-compact" id="deals-free-grid"></div>
+    </main>
+
+    <footer class="footer"></footer>
+    <script src="js/games-data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/deals.js"></script>
+</body>
+</html>

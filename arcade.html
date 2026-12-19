@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>GamePortal - Mini-Game Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar"></nav>
+
+    <main class="page-container">
+        <div class="page-header">
+            <div>
+                <h1 class="page-title">Góc Mini-Game Arcade</h1>
+                <p class="page-subtitle">4 trò chơi giải trí viết hoàn toàn bằng JavaScript cơ bản (Canvas 2D &amp; DOM). Tự động lưu điểm cao vào trình duyệt!</p>
+            </div>
+            <a href="library.html?tab=profile" class="btn-outline">🏆 Xem Thành Tựu</a>
+        </div>
+
+        <div class="arcade-shell">
+            <aside class="arcade-sidebar" id="arcade-sidebar">
+                <button type="button" class="arcade-game-btn active" data-arcade="snake">
+                    <span style="font-size:26px;">🐍</span>
+                    <div><strong>Neon Snake</strong><small>Rắn săn mồi cổ điển bản Cyber</small></div>
+                </button>
+                <button type="button" class="arcade-game-btn" data-arcade="aim">
+                    <span style="font-size:26px;">🎯</span>
+                    <div><strong>Aim Target Pro</strong><small>Thử thách phản xạ FPS 30 giây</small></div>
+                </button>
+                <button type="button" class="arcade-game-btn" data-arcade="memory">
+                    <span style="font-size:26px;">🃏</span>
+                    <div><strong>Cyber Memory</strong><small>Lật thẻ tìm 8 cặp biểu tượng</small></div>
+                </button>
+                <button type="button" class="arcade-game-btn" data-arcade="breaker">
+                    <span style="font-size:26px;">🧱</span>
+                    <div><strong>Neon Breaker</strong><small>Đập gạch phản xạ tốc độ cao</small></div>
+                </button>
+            </aside>
+
+            <section class="arcade-stage" id="arcade-stage"></section>
+        </div>
+    </main>
+
+    <footer class="footer"></footer>
+    <script src="js/games-data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/arcade.js"></script>
+</body>
+</html>
