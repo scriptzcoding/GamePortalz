@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0c1428"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g transform="translate(940,300)" opacity="0.82">
+    <circle cx="0" cy="0" r="140" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="14 10"/>
+    <circle cx="0" cy="0" r="95" fill="#4338ca" fill-opacity="0.22" stroke="#f43f5e" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#22d3ee" stroke-width="2"/>
+    <circle cx="0" cy="0" r="7" fill="#f43f5e"/>
+    <line x1="-185" y1="0" x2="-55" y2="0" stroke="#22d3ee" stroke-width="3"/>
+    <line x1="55" y1="0" x2="185" y2="0" stroke="#22d3ee" stroke-width="3"/>
+    <line x1="0" y1="-185" x2="0" y2="-55" stroke="#22d3ee" stroke-width="3"/>
+    <line x1="0" y1="55" x2="0" y2="185" stroke="#22d3ee" stroke-width="3"/>
+  </g>
+  <path d="M0 640 L180 510 L260 510 L290 420 L430 420 L460 540 L690 540 L730 460 L920 460 L960 570 L1280 500 L1280 720 L0 720 Z" fill="#05070e" fill-opacity="0.72"/>
+  <rect x="44" y="40" width="320" height="64" rx="12" fill="#060914" fill-opacity="0.72" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.5"/>
+  <rect x="64" y="58" width="210" height="10" rx="5" fill="#1e293b"/>
+  <rect x="64" y="58" width="165" height="10" rx="5" fill="#22d3ee"/>
+  <rect x="64" y="78" width="160" height="8" rx="4" fill="#1e293b"/>
+  <rect x="64" y="78" width="110" height="8" rx="4" fill="#f43f5e"/>
+  <rect x="1050" y="40" width="185" height="110" rx="12" fill="#060914" fill-opacity="0.72" stroke="#f43f5e" stroke-opacity="0.6" stroke-width="1.5"/>
+  <circle cx="1142" cy="95" r="34" fill="none" stroke="#22d3ee" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="1142" cy="95" r="6" fill="#f43f5e"/>
+  <text x="44" y="676" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Titan Arena Online — Gameplay HUD</text>
+</svg>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#0d1f2d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g transform="translate(930,300)">
+    <rect x="-130" y="-130" width="110" height="110" rx="18" fill="#38bdf8" fill-opacity="0.28" stroke="#38bdf8" stroke-width="3" transform="rotate(-12)"/>
+    <rect x="20" y="-95" width="105" height="105" rx="18" fill="#fde047" fill-opacity="0.28" stroke="#fde047" stroke-width="3" transform="rotate(14)"/>
+    <rect x="-55" y="15" width="120" height="120" rx="22" fill="#0284c7" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2.5" transform="rotate(6)"/>
+    <circle cx="8" cy="75" r="24" fill="#38bdf8"/>
+  </g>
+  <path d="M0 640 Q320 530 640 600 T1280 540 L1280 720 L0 720 Z" fill="#060914" fill-opacity="0.65"/>
+  <rect x="44" y="44" width="240" height="44" rx="22" fill="#060914" fill-opacity="0.75" stroke="#fde047" stroke-width="1.5"/>
+  <text x="164" y="72" text-anchor="middle" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">CHẾ ĐỘ CHIẾN DỊCH</text>
+  <g transform="translate(84,150)">
+    <rect width="380" height="240" rx="16" fill="#060914" fill-opacity="0.62" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <path d="M30 180 L110 110 L190 140 L280 70 L345 95" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="110" cy="110" r="8" fill="#fde047"/>
+    <circle cx="280" cy="70" r="8" fill="#38bdf8"/>
+  </g>
+  <text x="44" y="676" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Skyward Artisans — Bản Đồ &amp; Khám Phá</text>
+</svg>
